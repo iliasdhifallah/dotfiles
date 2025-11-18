@@ -1,0 +1,50 @@
+window:
+  opacity: 1
+  padding:
+    x: 8
+    y: 8
+  dimensions:
+    columns: 93
+    lines: 23
+font:
+  normal:
+    family: "JetBrainsMono Nerd Font"
+  size: 13
+scrolling:
+  history: 12000
+cursor:
+  style:
+    shape: Block
+    blinking: Off
+  blink_interval: 500
+  unfocused_hollow: true
+colors:
+  primary:
+    background: '#2C2C2C'
+    foreground: '#F1F1F1'
+    bright_foreground: '#FFFFFF'
+    dim_foreground: '#F1F1F1'
+  cursor:
+    text: '#1A1A1A'
+    cursor: '#FFFFFF'
+  selection:
+    text: '#1A1A1A'
+    background: '#FFFFFF'
+  normal:
+    black:   '#121212'
+    red:     '#A52AFF'
+    green:   '#7129FF'
+    yellow:  '#3D2AFF'
+    blue:    '#2B4FFF'
+    magenta: '#2883FF'
+    cyan:    '#28B9FF'
+    white:   '#F1F1F1'
+  bright:
+    black:   '#666666'
+    red:     '#BA5AFF'
+    green:   '#905AFF'
+    yellow:  '#685AFF'
+    blue:    '#5C78FF'
+    magenta: '#5EA2FF'
+    cyan:    '#5AC8FF'
+    white:   '#FFFFFF'
